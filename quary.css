@@ -1,0 +1,38 @@
+.container{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+food{
+      border: 1px solid turquoise;
+      padding: 10px;
+      border-radius: 10px;
+
+
+    }
+food img{
+    width: 100%;
+}
+
+
+
+/* smaller devices */
+@media screen and (max-width: 576px) {
+    food{
+        background-color: aquamarine;
+    }
+    .container{
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+/* medium devices */
+@media screen and (min-width: 577px) and (max-width: 992px) {
+    food{
+        background-color: lightblue;
+    }
+    .container{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+/* larger devices */

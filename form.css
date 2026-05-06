@@ -1,0 +1,26 @@
+
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+   
+}
+.login-form-container{
+    display: flex;
+    justify-content: center;
+}
+.login-form{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid tomato;
+    width: 50%;
+
+}
+.login-form input{
+    margin-top: 20px;
+
+ 
+}
